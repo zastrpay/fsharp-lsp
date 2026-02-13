@@ -1,0 +1,19 @@
+{
+    "fsharp": {
+        "command": "fsautocomplete",
+        "args": [
+            "--adaptive-lsp-server-enabled"
+        ],
+        "extensionToLanguage": {
+            ".fs": "fsharp",
+            ".fsi": "fsharp",
+            ".fsx": "fsharp",
+            ".fsscript": "fsharp",
+            ".fsproj": "fsharp"
+        },
+        "transport": "stdio",
+        "initializationOptions": {
+            "AutomaticWorkspaceInit": true
+        }
+    }
+}

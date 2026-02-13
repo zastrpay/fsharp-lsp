@@ -1,0 +1,16 @@
+{
+    "name": "fsautocomplete",
+    "version": "1.0.0",
+    "description": "F# language server (FsAutoComplete) for Claude Code",
+    "author": {
+        "name": "Zastrpay"
+    },
+    "license": "MIT",
+    "keywords": [
+        "fsharp",
+        "f#",
+        "lsp",
+        "language-server"
+    ],
+    "lspServers": "./.lsp.json"
+}
