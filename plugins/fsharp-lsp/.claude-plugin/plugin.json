@@ -1,5 +1,5 @@
 {
-    "name": "fsautocomplete",
+    "name": "fsharp-lsp",
     "version": "1.0.0",
     "description": "F# language server (FsAutoComplete) for Claude Code",
     "author": {

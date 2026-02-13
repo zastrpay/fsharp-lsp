@@ -1,16 +1,20 @@
-# F# Language Server Plugin for Claude Code
+# Zastrpay Claude Code Plugins
 
-A Claude Code plugin that integrates [FsAutoComplete](https://github.com/fsharp/FsAutoComplete) as an LSP server, giving Claude Code F# language intelligence (diagnostics, completions, go-to-definition, etc.).
+A marketplace of Claude Code plugins by Zastrpay.
 
-## Prerequisites
+## Available Plugins
 
-Install FsAutoComplete as a .NET tool:
+### fsharp-lsp
+
+Integrates [FsAutoComplete](https://github.com/fsharp/FsAutoComplete) as an LSP server, giving Claude Code F# language intelligence (diagnostics, completions, go-to-definition, etc.).
+
+**Prerequisite:** Install FsAutoComplete as a .NET tool:
 
 ```bash
 dotnet tool install -g fsautocomplete
 ```
 
-Make sure `fsautocomplete` is on your `PATH`. Verify with:
+Verify it's on your `PATH`:
 
 ```bash
 fsautocomplete --version
@@ -18,12 +22,13 @@ fsautocomplete --version
 
 ## Installation
 
-Install the plugin in Claude Code:
+Add the marketplace and install a plugin:
 
-```bash
-claude plugin add <github-url>
+```
+/plugin marketplace add zastrpay/claude-plugins
+/plugin install fsharp-lsp@zastrpay-plugins
 ```
 
-## What it does
+## What fsharp-lsp does
 
-This plugin starts FsAutoComplete via stdio and registers it for `.fs`, `.fsi`, `.fsx`, `.fsscript`, and `.fsproj` files. It enables `AutomaticWorkspaceInit` so the language server automatically discovers your F# projects.
+Starts FsAutoComplete via stdio and registers it for `.fs`, `.fsi`, `.fsx`, `.fsscript`, and `.fsproj` files. Enables `AutomaticWorkspaceInit` so the language server automatically discovers your F# projects.

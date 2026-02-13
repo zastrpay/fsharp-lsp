@@ -1,0 +1,13 @@
+{
+    "name": "zastrpay-plugins",
+    "owner": {
+        "name": "Zastrpay"
+    },
+    "plugins": [
+        {
+            "name": "fsharp-lsp",
+            "source": "./plugins/fsharp-lsp",
+            "description": "F# language server (FsAutoComplete) for Claude Code"
+        }
+    ]
+}
